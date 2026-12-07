@@ -1,4 +1,7 @@
 # AS2_Lesson08
+## 2026-12-07 Update.
+### namespace / staticなクラス、メソッド、変数
+
 ## 2026-11-30 Update.
 ### 構造体を使ったMonoからの脱却
 MonoBehaviourを使わずにプレイヤーを実装する
