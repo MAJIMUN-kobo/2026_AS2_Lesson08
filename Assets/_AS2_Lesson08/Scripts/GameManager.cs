@@ -1,9 +1,12 @@
 using UnityEngine;
 
+
 public class GameManager : MonoBehaviour
 {
     public Player player;
     public Player player2;
+
+    Game2.GameManager game2Manager;
 
     void Start()
     {
